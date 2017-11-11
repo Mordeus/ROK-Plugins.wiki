@@ -1,6 +1,7 @@
 ProtectedZone Documentation
 
-API Usage examples:
+>API Usage examples:
+
 (bool) NewZone(string[] args, Player player = null) //Create a Zone from an external plugin
 // args[0] = "zone name"
 // args[1] = "Vector3 or if player types "here""
@@ -40,4 +41,4 @@ object TryGetZoneId(Player player)
     return ProtectedZone.Call("GetZoneId", player);
 } 
 
-See AntiLoot for a good example of this.
+>See AntiLoot for a good example of this.
