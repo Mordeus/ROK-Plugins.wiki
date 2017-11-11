@@ -21,27 +21,26 @@ ProtectedZone Documentation
 (bool) HasFlag(string zoneId, string zoneFlag) //checks if the specified zone has the specified flag, returns true if zone has flag, otherwise false.
 
 Example code:
-var zoneId = TryGetZoneId(player);
-
-var zoneFlag = "nodamage";
+    var zoneId = TryGetZoneId(player);
+    var zoneFlag = "nodamage";
 
     if (isInZone(player))
-{
-if (hasFlag(zoneId.ToString(), zoneFlag))
-    SendReply(player, "Has nodamage flag!");
-}
+    {
+    if (hasFlag(zoneId.ToString(), zoneFlag))
+        SendReply(player, "Has nodamage flag!");
+    }
  
-bool isInZone(Player player)
-{
-    return (bool)ProtectedZone.Call("IsPlayerInZone", player);
-}
-bool hasFlag(string zoneId, string zoneFlag)
-{
-    return (bool)ProtectedZone.Call("HasFlag", zoneId, zoneFlag);
-}
-object TryGetZoneId(Player player)
-{
-    return ProtectedZone.Call("GetZoneId", player);
-} 
+    bool isInZone(Player player)
+    {
+        return (bool)ProtectedZone.Call("IsPlayerInZone", player);
+    }
+    bool hasFlag(string zoneId, string zoneFlag)
+    {
+        return (bool)ProtectedZone.Call("HasFlag", zoneId, zoneFlag);
+    }
+    object TryGetZoneId(Player player)
+    {
+        return ProtectedZone.Call("GetZoneId", player);
+    } 
 
 >See AntiLoot for a good example of this.
