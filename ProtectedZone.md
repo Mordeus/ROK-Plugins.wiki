@@ -5,8 +5,8 @@ ProtectedZone Documentation
 (bool) NewZone(string[] args, Player player = null) //Create a Zone from an external plugin
 
 // args[0] = "zone name"
-// args[1] = "Vector3 or if player types "here""
-// Returns true if the zone is saved, else returns false 
+
+// args[1] = "Vector3 or if player types "here""// Returns true if the zone is saved, else returns false 
 
 (bool) RemoveZone(string ZoneId) //Erase a zone by ZoneID. // Returns true if the zone was removed or false if it doesn't exist.
 
