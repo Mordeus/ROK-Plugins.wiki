@@ -3,6 +3,7 @@ ProtectedZone Documentation
 >API Usage examples:
 
 (bool) NewZone(string[] args, Player player = null) //Create a Zone from an external plugin
+
 // args[0] = "zone name"
 // args[1] = "Vector3 or if player types "here""
 // Returns true if the zone is saved, else returns false 
