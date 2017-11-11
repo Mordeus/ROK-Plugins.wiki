@@ -22,8 +22,10 @@ ProtectedZone Documentation
 
 Example code:
 var zoneId = TryGetZoneId(player);
+
 var zoneFlag = "nodamage";
-if (isInZone(player))
+
+    if (isInZone(player))
 {
 if (hasFlag(zoneId.ToString(), zoneFlag))
     SendReply(player, "Has nodamage flag!");
