@@ -13,7 +13,7 @@ Commands:
 
 **/popup help** - Display the help menu
 
-**/rules **- Lists all rules
+**/rules ** - Lists all rules
 
 **/commands** - Lists all commands
 
