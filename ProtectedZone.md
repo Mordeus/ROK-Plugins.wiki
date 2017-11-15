@@ -13,16 +13,22 @@ Known Bugs:
 
 Commands:
 
-**/zone help** - Display the help menu
-**/zone add <name>** - Sets Zone where you stand
-**/zone list** - Lists all zones
-**/zone remove <num>** - Removes zone
-**/zone info** - Lists all Info and flags(must be in zone)
-**/zone edit <flag> <value>**- Edit zone values(must be in zone)
+**/zone help** - Display the help menu  
+
+**/zone add <name>** - Sets Zone where you stand  
+
+**/zone list** - Lists all zones  
+
+**/zone remove <num>** - Removes zone  
+
+**/zone info** - Lists all Info and flags(must be in zone)  
+
+**/zone edit <flag> <value>**- Edit zone values(must be in zone)  
+
 you can continue to enter <flag> <value> after the first one, as many as you want. example:
 **/zone edit <flag> <value> <flag> <value>**
 
-Zone Flags/values:
+**Zone Flags/values:**
 Can be changed with command /zone edit <flag> <value>
 
 radius: 20 is default, can be changed.
