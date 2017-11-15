@@ -10,19 +10,33 @@ None.
 Commands:
 
 **/popup <text>** - Server wide Popup(same as server command)
+
 **/popup help** - Display the help menu
+
 **/rules **- Lists all rules
+
 **/commands** - Lists all commands
+
 **/notices** - Lists all notices
+
 **/addrule <text>** - Adds a rule.
+
 **/deleterule <num>** - Removes rule.
+
 **/editrule <num> <text>**- Edit rules.
+
 **/addcommand <text>** - Adds a command.
+
 **/deletecommand <num>** - Removes command.
+
 **/editcommand <num> <text>**- Edit commands.
+
 **/addnotice <text>** - Adds a notice.
+
 **/deletenotice <num>** - Removes notice.
+
 **/editnotice <num> <text>**- Edit notices.
+
 **/clearnotice**- Clears Notice PlayerData
 
 There are 2 ways to edit the data, one is with the above commands, and remember that <num> refers to the number in the data file located in the Oxide/Data/PopUpManager Folder. The other is to edit the data folder directly. It will load a default one on first use for you to edit.
