@@ -17,6 +17,7 @@ None. It is handled in the config
 Oxide/lang: edit the messages here.
 
 Config:
+
     {
       "AdminCanLoot": false,
       "AllowCampFireLooting": false,
