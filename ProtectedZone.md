@@ -32,33 +32,56 @@ you can continue to enter "flag" "value" after the first one, as many as you wan
 **Zone Flags/values:**
 Can be changed with command /zone edit <flag> <value>
 
-radius: 20 is default, can be changed.
-nopvp : true/false - no pvp damage
-nobuild : true/false - cant place blocks or Crest
-nodamage : true/false - nodamage to blocks
-nosleeperdamage : true/false
-nocrestdamage : true/false
-noroping : true/false
-nopve : true/false - no animal/villager damage from or to player
-noprefabdamage : true/false
-ejectplayer : true/false -ZoneCheckOn must be true
-ejectsleeper: true/false - ejects a sleeper if they fall asleep in a zone(log)
-messageon : true/false - a repeating message only in zone
-entermessageon : true/false - on enter zone
-exitmessageon : true/false - on exit zone
-zonemessage: "message" - repeating message
-entermessage: "message"
-exitmessage: "message"
+radius: 20 is default, can be changed.  
 
-Additional Flags available if AntiLoot is Loaded:
-nochestlooting: true/false
-nostationlooting: true/false
-nocampfirelooting: true/false
-nofireplacelooting: true/false
-notorchlooting: true/false
-nofurniturelooting: true/false
-novillagerlooting: true/false
+nopvp : true/false - no pvp damage  
 
+nobuild : true/false - cant place blocks or Crest  
+
+nodamage : true/false - nodamage to blocks  
+
+nosleeperdamage : true/false  
+
+nocrestdamage : true/false  
+
+noroping : true/false  
+
+nopve : true/false - no animal/villager damage from or to player  
+
+noprefabdamage : true/false  
+
+ejectplayer : true/false -ZoneCheckOn must be true  
+
+ejectsleeper: true/false - ejects a sleeper if they fall asleep in a zone(log)  
+
+messageon : true/false - a repeating message only in zone  
+
+entermessageon : true/false - on enter zone  
+
+exitmessageon : true/false - on exit zone  
+
+zonemessage: "message" - repeating message  
+
+entermessage: "message"  
+
+exitmessage: "message"  
+
+
+Additional Flags available if AntiLoot is Loaded:  
+
+nochestlooting: true/false  
+
+nostationlooting: true/false  
+
+nocampfirelooting: true/false  
+
+nofireplacelooting: true/false  
+
+notorchlooting: true/false  
+
+nofurniturelooting: true/false  
+
+novillagerlooting: true/false  
 
 Config:
 Code (Text):
