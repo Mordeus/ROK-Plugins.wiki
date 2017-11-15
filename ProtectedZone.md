@@ -26,7 +26,7 @@ Commands:
 **/zone edit <flag> <value>**- Edit zone values(must be in zone)  
 
 you can continue to enter <flag> <value> after the first one, as many as you want. example:
-**/zone edit <flag> <value> <flag> <value>**
+**/zone edit** <flag> <value> <flag> <value>
 
 **Zone Flags/values:**
 Can be changed with command /zone edit <flag> <value>
